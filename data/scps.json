@@ -1,0 +1,44 @@
+{
+  "scps": [
+    {
+      "id": "SCP-002",
+      "objectClass": "Euclid",
+      "image": "images/800px-SCP002.jpg",
+      "imageAlt": "SCP-002 containment chamber",
+      "description": "SCP-002 resembles a tumorous, fleshy growth with a volume of roughly 60 cubic metres. An iron valve hatch on one side leads to its interior, which appears to be a standard low-rent apartment of modest size. The room contains furniture which appears to be sculpted bone, woven hair, and various other biological substances produced by the human body. Only living humans trigger its conversion process — animals and cadavers have no effect.",
+      "containment": "SCP-002 must remain connected to a suitable power supply at all times. The containment area is to be kept at negative air pressure. A minimum of two personnel are required within 20 metres at all times. No personnel below Level 3 are permitted without written authorisation from two Level 4 administrators."
+    },
+    {
+      "id": "SCP-003",
+      "objectClass": "Euclid",
+      "image": "",
+      "imageAlt": "",
+      "description": "SCP-003 consists of two components. SCP-003-1 appears to be composed of chitin, hair, and nails arranged in a configuration similar to a computer motherboard, predating known circuit boards by thousands of years. SCP-003-2 is a stone tablet with unknown runes that emit pale flickering light. When temperature drops below 35 degrees Celsius, SCP-003-1 begins exponential growth, converting surrounding matter into an unidentified anomalous substance.",
+      "containment": "SCP-003 must be maintained at no less than 35 degrees Celsius, ideally above 100 degrees Celsius. No living multicellular organisms of Category IV or higher complexity may contact it. SCP-003-2 must remain powered via Generator 003-IX at all times. SCP-003-1 must not be removed from SCP-003-2 except in emergency procedures."
+    },
+    {
+      "id": "SCP-004",
+      "objectClass": "Euclid",
+      "image": "images/SCP004_door.jpg",
+      "imageAlt": "SCP-004-1, the wooden barn door anomaly",
+      "description": "SCP-004 consists of an old wooden barn door and a set of twelve rusted steel keys. Ten of the keys cause test subjects to be violently torn apart across multiple dimensions. Only SCP-004-7 allows safe passage, leading to an impossibly large room. SCP-004-12 causes survivors to return in a near-catatonic state. The door appears to propagate spatiotemporal anomalies, with personnel reporting lost time after leaving the facility.",
+      "containment": "Keys SCP-004-2 through SCP-004-13 are not permitted to be moved off-site unless accompanied by two Level 4 security personnel. No component of SCP-004 may be taken through SCP-004-1. If the facility is breached, the keys must be brought inside and the door closed before activating Site 62's on-site warhead. Unauthorised removal of keys results in immediate termination."
+    },
+    {
+      "id": "SCP-005",
+      "objectClass": "Safe",
+      "image": "images/SCP-005.jpg",
+      "imageAlt": "SCP-005, an ornate anomalous key",
+      "description": "SCP-005 resembles an ornate key displaying the characteristics of a typical mass-produced key from the 1920s. It has the unique ability to open any mechanical or digital lock with relative ease. It has been tentatively classified as sentient, as it appears unable to open locks it cannot identify as such — in approximately 50% of cases where a lock was heavily disguised, SCP-005 failed to deactivate it.",
+      "containment": "SCP-005 poses no immediate risk but requires restricted access due to its unique capabilities. Removal from its containment area requires approval from at least one Level 4 personnel. SCP-005 may not be used for vending machine repairs, opening lockers, or as a spare home key. Removal from the compound results in immediate termination."
+    },
+    {
+      "id": "SCP-006",
+      "objectClass": "Safe",
+      "image": "",
+      "imageAlt": "",
+      "description": "SCP-006 is a small natural spring located 60 kilometres west of Astrakhan, disguised by a chemical factory. The water it produces is chemically identical to mineral water but grants remarkable healing properties to humans and higher primates, including enhanced immune response, accelerated tissue repair, and the ability to regenerate DNA damaged by cellular duplication. Hostile bacteria and viral agents are destroyed immediately upon contact with the liquid.",
+      "containment": "Personnel interacting with SCP-006 must wear modified Class VI BNC suits and are deliberately misinformed about its true nature via SCP-006B or SCP-006C briefing materials. Any personnel who make physical contact with the liquid are to be confined and terminated by incineration. Acquisition of liquid from SCP-006 requires approval from three O5-level personnel."
+    }
+  ]
+}
